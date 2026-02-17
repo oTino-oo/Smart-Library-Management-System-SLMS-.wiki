@@ -19,4 +19,5 @@
 ->set library rules
 
 # NON-FUNTIONS
--> 
+-> Passwords/user logins should be protected
+-> System should be easy to update
