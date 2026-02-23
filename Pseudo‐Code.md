@@ -1,4 +1,5 @@
-# CLASS User
+# USER
+ CLASS User
     userID
     userName
     userPassword
@@ -13,7 +14,8 @@
         RETURN "User"
 END CLASS
 
-# CLASS Member : User
+# MEMBER
+CLASS Member : User
     booksBorrowed
     bookLimit
 
@@ -35,7 +37,8 @@ END CLASS
         RETURN "Member"
 END CLASS
 
-# CLASS Librarian : User
+# LIBRARIAN
+ CLASS Librarian : User
 
     FUNCTION addBook(book)
         PRINT "Book added"
@@ -54,7 +57,8 @@ END CLASS
         RETURN "Librarian"
 END CLASS
 
-# CLASS Administrator : User
+# ADMINISTRATOR
+CLASS Administrator : User
 
     FUNCTION createMember()
         PRINT "Member created"
@@ -72,7 +76,8 @@ END CLASS
         RETURN "Administrator"
 END CLASS
 
-# CLASS Book
+# BOOK
+ CLASS Book
     title
     author
     status
