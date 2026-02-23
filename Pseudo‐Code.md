@@ -80,6 +80,7 @@ END CLASS
     FUNCTION getStatus()
         RETURN status
 
-    FUNCTION setStatus(s)
-        status = s
+    FUNCTION setStatus()
+        status
+
 END CLASS
