@@ -1,7 +1,7 @@
 # FUNCTIONS/SERVICES:
 ## Members
 * Log in 
-* View Borrowing info* 
+* View Borrowing info 
 * Search and Reserve Book 
 * Check Book Availability
 * Reserve books currently on loan
@@ -15,8 +15,8 @@
 ## Administrators
 * Create and manage member account
 * Create and manage librarian accounts
-* deactivate user accounts
-* set library rules
+* Deactivate user accounts
+* Set library rules
 
 # NON-FUNTIONS
 *  Passwords/user logins should be protected
