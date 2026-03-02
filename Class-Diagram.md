@@ -5,6 +5,6 @@ At the bottom is a Book class with attributes bookTitle, bookAuthor, and bookSta
 
 <img width="717" height="734" alt="image" src="https://github.com/user-attachments/assets/50cdc634-8353-4ee6-8afa-85e1737bbe6b" />
 
-# Claas Diagram Iteration 2 
+# Class Diagram Iteration 2 
 
 
