@@ -89,7 +89,7 @@ CLASS Book
 
 END CLASS
 
-#Second iteration (Classes)
+# Second iteration (Classes)
 
 CLASS User
 
@@ -205,4 +205,3 @@ CLASS Administrator : User
     END FUNCTION
 END CLASS
 
-#Main Program
