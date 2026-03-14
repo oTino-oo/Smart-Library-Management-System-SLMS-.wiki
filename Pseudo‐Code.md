@@ -88,7 +88,9 @@ CLASS Book
         status
 
 END CLASS
-# Second iteration (Classes)
+
+#Second iteration (Classes)
+
 CLASS User
 
     id
