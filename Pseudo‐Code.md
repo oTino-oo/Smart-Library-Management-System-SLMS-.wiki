@@ -150,6 +150,7 @@ CLASS Member : User
     FUNCTION getUserType()
         RETURN "Member"
     END FUNCTION
+
 END CLASS
 
 CLASS Librarian : User
@@ -203,5 +204,23 @@ CLASS Administrator : User
     FUNCTION getUserType()
         RETURN "Administrator"
     END FUNCTION
+
 END CLASS
+
+CLASS Book
+
+    title
+    author
+    status
+    dueDate
+
+    FUNCTION getStatus()
+        RETURN status
+    END FUNCTION
+
+    FUNCTION setStatus(newStatus)
+        status = newStatus
+    END FUNCTION
+END CLASS
+
 
