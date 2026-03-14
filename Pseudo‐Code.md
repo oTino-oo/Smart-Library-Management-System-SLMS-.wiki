@@ -1,5 +1,6 @@
-# First iteration 
+# First iteration (Classes)
 CLASS User
+
     userID
     userName
     userPassword
@@ -15,6 +16,7 @@ CLASS User
 END CLASS
 
 CLASS Member : User
+
     booksBorrowed
     bookLimit
 
@@ -73,7 +75,8 @@ CLASS Administrator : User
         RETURN "Administrator"
 END CLASS
 
- CLASS Book
+CLASS Book
+    
     title
     author
     status
@@ -85,3 +88,119 @@ END CLASS
         status
 
 END CLASS
+# Second iteration (Classes)
+CLASS User
+
+    id
+    name
+    password
+
+    FUNCTION Login(inputName, inputPassword)
+        IF inputName = name AND inputPassword = password
+            RETURN true
+        ELSE
+            RETURN false
+    END FUNCTION
+
+    FUNCTION getUserType()
+        RETURN "User"
+    END FUNCTION
+END CLASS
+
+CLASS Member : User
+
+    booksBorrowed
+    bookLimit
+
+    FUNCTION checkBorrowingInfo()
+        DISPLAY booksBorrowed
+        DISPLAY bookLimit
+    END FUNCTION
+
+    FUNCTION searchBook(title)
+        DISPLAY "Searching", title
+    END FUNCTION
+
+    FUNCTION checkAvailability(book)
+        RETURN book.status
+    END FUNCTION
+
+    FUNCTION reserveBook(book)
+        IF book.status = "Available"
+            book.status = "Reserved"
+        END IF
+    END FUNCTION
+
+    FUNCTION borrowBook(book)
+        IF booksBorrowed < bookLimit AND book.status = "Available"
+            book.status = "Borrowed"
+            booksBorrowed = booksBorrowed + 1
+        END IF
+    END FUNCTION
+
+    FUNCTION returnBook(book)
+        IF book.status = "Borrowed"
+            book.status = "Available"
+            booksBorrowed = booksBorrowed - 1
+        END IF
+    END FUNCTION
+
+    FUNCTION getUserType()
+        RETURN "Member"
+    END FUNCTION
+END CLASS
+
+CLASS Librarian : User
+
+    FUNCTION addBook(book)
+        DISPLAY "Book added"
+    END FUNCTION
+
+    FUNCTION removeBook(book)
+        DISPLAY "Book removed"
+    END FUNCTION
+
+    FUNCTION borrowRequest(member, book)
+        IF book.status = "Available"
+            book.status = "Borrowed"
+        END IF
+    END FUNCTION
+
+    FUNCTION reserveRequest(book)
+        IF book.status = "Available"
+            book.status = "Reserved"
+        END IF
+    END FUNCTION
+
+    FUNCTION generateReport()
+        DISPLAY "Report generated"
+    END FUNCTION
+
+    FUNCTION getUserType()
+        RETURN "Librarian"
+    END FUNCTION
+END CLASS
+CLASS Administrator : User
+
+    FUNCTION createMember()
+        DISPLAY "Member created"
+    END FUNCTION
+
+    FUNCTION createLibrarian()
+        DISPLAY "Librarian created"
+    END FUNCTION
+
+    FUNCTION deactivateUser(user)
+        DISPLAY "User deactivated"
+    END FUNCTION
+
+    FUNCTION createLibraryRules()
+        DISPLAY "Rules created"
+    END FUNCTION
+
+    FUNCTION getUserType()
+        RETURN "Administrator"
+    END FUNCTION
+END CLASS
+
+#Main Program
