@@ -85,7 +85,7 @@ CLASS Book
         RETURN status
 
     FUNCTION setStatus()
-        status
+        status = newStatus
 
 END CLASS
 
