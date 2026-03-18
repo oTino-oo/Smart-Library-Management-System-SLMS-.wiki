@@ -223,4 +223,86 @@ CLASS Book
     END FUNCTION
 END CLASS
 
+# Main Program 
 
+DISPLAY "Smart Library Management System"
+
+DISPLAY user role options
+1 Member
+2 Librarian
+3 Administrator
+
+INPUT role
+
+CREATE Book object
+SET title, author, status
+
+CREATE Member object
+SET member details and borrowing limit
+
+CREATE Librarian object
+SET librarian details
+
+CREATE Administrator object
+SET administrator details
+
+IF role = Member
+
+    INPUT username
+    INPUT password
+
+    IF login successful
+
+        REPEAT
+            DISPLAY Member Menu
+            INPUT choice
+
+            IF choice = Search
+                CALL searchBook
+
+            IF choice = Check Availability
+                CALL getStatus
+
+            IF choice = Borrow Book
+                CALL borrowBook
+
+            IF choice = Return Book
+                CALL returnBook
+
+            IF choice = Reserve Book
+                CALL reserveBook
+
+            IF choice = Borrowing Info
+                CALL checkBorrowingInfo
+
+        UNTIL user exits
+
+END IF
+
+
+IF role = Librarian
+
+    REPEAT
+        DISPLAY Librarian Menu
+        INPUT choice
+
+        CALL librarian function
+
+    UNTIL user exits
+
+END IF
+
+
+IF role = Administrator
+
+    REPEAT
+        DISPLAY Administrator Menu
+        INPUT choice
+
+        CALL admin function
+
+    UNTIL user exits
+
+END IF
+
+END PROGRAM
